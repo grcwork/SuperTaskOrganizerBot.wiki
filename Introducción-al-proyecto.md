@@ -13,4 +13,4 @@ Bienvenido a la Wiki del proyecto SuperTaskOrganizerBot, este es un bot de Teleg
 * /lists -> permite ver las listas y tareas disponibles
 * /newlist -> permite crear una lista nueva
 * /newtask permite crear una tarea nueva
-* /help permite obtener ayuda sobre el funcionamiento del bot
+* /help -> permite obtener ayuda sobre el funcionamiento del bot
