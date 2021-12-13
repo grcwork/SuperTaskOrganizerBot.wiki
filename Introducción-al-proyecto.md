@@ -14,3 +14,7 @@ Bienvenido a la Wiki del proyecto SuperTaskOrganizerBot, este es un bot de Teleg
 * /newlist -> permite crear una lista nueva
 * /newtask permite crear una tarea nueva
 * /help -> permite obtener ayuda sobre el funcionamiento del bot
+
+### Dependencias
+
+Esta herramienta está construida sobre la librería python-telegram-bot
