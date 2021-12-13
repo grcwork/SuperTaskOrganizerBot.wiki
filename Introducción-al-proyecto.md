@@ -1,1 +1,1 @@
-Welcome to the SuperTaskOrganizerBot wiki!
+## Bienvenido a la Wiki del proyecto SuperTaskOrganizerBot, este es un bot de Telegram que ayuda a los usuarios administrar tareas.
