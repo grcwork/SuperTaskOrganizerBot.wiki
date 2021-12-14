@@ -12,7 +12,9 @@ Bienvenido a la Wiki del proyecto SuperTaskOrganizerBot, este es un bot de Teleg
 
 * /lists -> permite ver las listas y tareas disponibles
 * /newlist -> permite crear una lista nueva
-* /newtask permite crear una tarea nueva
+* /newtask -> permite crear una tarea nueva
+* /deletetask -> permite eliminar una tarea
+* /deletelist -> permite eliminar una lista y todas sus tareas
 * /help -> permite obtener ayuda sobre el funcionamiento del bot
 
 ### Dependencias
