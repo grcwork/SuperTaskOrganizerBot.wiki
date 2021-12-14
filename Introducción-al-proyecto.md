@@ -19,4 +19,8 @@ Bienvenido a la Wiki del proyecto SuperTaskOrganizerBot, este es un bot de Teleg
 
 ### Dependencias
 
+### Utilizar el bot
+
+Para utilizar el bot, búscalo como @SuperTaskOrganizerBot o visita https://telegram.me/SuperTaskOrganizerBot.
+
 Esta herramienta está construida sobre la librería python-telegram-bot
